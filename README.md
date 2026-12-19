@@ -33,3 +33,19 @@ Git安裝與GitHub註冊見第十六章第2節；第一筆commit、diff、GitHub
 - 和 Figma 不一樣：1024 到 1279 已經換成桌面版，任務欄太窄，長的任務名稱換成四行。Figma 的桌面最窄只做到 1280。
 - 和 Figma 不一樣：「已逾期」統計卡裡的任務名稱太長時，後面變成「…」，看不完整。
 - 和 Figma 不一樣：清單第一顆篩選是「全部 8」，Figma 是「待處理 3」。
+
+## 連結
+
+- 設計（Figma）：https://www.figma.com/design/CmJsNRDFdUesT3F4FrUH5g/
+- 程式和版本紀錄（GitHub）：https://github.com/SKYPAI0326/studio-tasks-web
+- 網站：https://skypai0326.github.io/studio-tasks-web/
+
+## 測過的範圍
+
+- 用 Chrome 打開公開網址，從登入、點第一筆任務、標記為完成到確認，都走過一次。
+- 寬度：見上面的「寬度檢查」。
+
+## 簡化的地方
+
+- 登入不檢查帳號密碼，也不會真的寄信。
+- 資料只在打開的頁面裡，重新整理就回到設定區寫的樣子。
