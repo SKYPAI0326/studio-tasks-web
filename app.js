@@ -9,7 +9,7 @@
 const SETTINGS = {
   pageTitle: '小隊待處理清單',          // 瀏覽器分頁上的名稱
   appName: '小隊任務',                  // App 名稱：登入頁、桌面版左上角
-  tagline: '今天要交的，一眼就看到。',  // 登入頁 App 名稱下面那一句
+  tagline: '小隊今天要交的，一眼就看到。',// 登入頁 App 名稱下面那一句
   me: { name: '小晴', email: 'xiaoqing@studio.tw', role: '工作室成員' },  // 登入的人
   team: ['小晴', '小安', '小宇'],       // 團隊成員；任務的負責人要從這裡挑
   today: '11 月 25 日 · 星期三',        // 畫面上顯示的「今天」
